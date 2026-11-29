@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://b4v0gh47xcg1k" path="res://Scripts/TileSetController.gd" id="2_jyd4i"]
 [ext_resource type="Texture2D" uid="uid://cvm0lsjswfd2o" path="res://Assets/Tilesheets(Indoors)/roguelikeIndoor_transparent.png" id="2_yulqo"]
 [ext_resource type="PackedScene" uid="uid://b60ec2qd7vecm" path="res://Scenes/PlayerCharacter.tscn" id="3_3tsjc"]
+[ext_resource type="PackedScene" uid="uid://co70k53oxls7" path="res://Scenes/Dumpster.tscn" id="5_mbnm7"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yulqo"]
 texture = ExtResource("1_fatdc")
@@ -6933,7 +6934,7 @@ texture = ExtResource("1_fatdc")
 [sub_resource type="TileSet" id="TileSet_b61vo"]
 sources/0 = SubResource("TileSetAtlasSource_rxlga")
 
-[node name="City2" type="Node2D" unique_id=890795682]
+[node name="City" type="Node2D" unique_id=890795682]
 
 [node name="MainTiles" type="TileMapLayer" parent="." unique_id=1413932385]
 texture_filter = 1
@@ -6985,7 +6986,10 @@ tile_set = SubResource("TileSet_1euqg")
 
 [node name="Player" parent="MainTiles" unique_id=1737794176 instance=ExtResource("3_3tsjc")]
 z_index = 20
-position = Vector2(63, 17)
+position = Vector2(41, -1)
+
+[node name="Dumpster" parent="." unique_id=364062589 instance=ExtResource("5_mbnm7")]
+position = Vector2(-241, -209)
 
 [connection signal="body_entered" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_entered"]
 [connection signal="body_exited" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_exited"]
