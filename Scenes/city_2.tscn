@@ -6951,7 +6951,6 @@ shape = SubResource("RectangleShape2D_pgfkp")
 [node name="BigBussinessArea" type="Area2D" parent="MainTiles" unique_id=492468475]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="MainTiles/BigBussinessArea" unique_id=1351487524]
-z_index = 5
 position = Vector2(-49, -113)
 shape = SubResource("RectangleShape2D_1euqg")
 
