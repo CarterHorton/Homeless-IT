@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b60ec2qd7vecm"]
 
 [ext_resource type="Script" uid="uid://dcxxi6gj2is7v" path="res://Scripts/PlayerCharacter.gd" id="1_5gnj7"]
+[ext_resource type="PackedScene" uid="uid://bud7gut5176u3" path="res://Scenes/Slots.tscn" id="1_uvrlg"]
 [ext_resource type="Texture2D" uid="uid://diue34jrp0am7" path="res://Assets/PlayerSprites/Player16.png" id="1_v7sut"]
 [ext_resource type="Texture2D" uid="uid://cvu1g28a24g55" path="res://Assets/PlayerSprites/Player16_WalkLeft.png" id="2_mdaju"]
 [ext_resource type="Texture2D" uid="uid://dish8ci0r7h21" path="res://Assets/PlayerSprites/Player16_WalkDown.png" id="2_vjvuw"]
@@ -510,3 +511,5 @@ zoom = Vector2(4, 4)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=999728246]
 position = Vector2(0, 1)
 shape = SubResource("CapsuleShape2D_1euqg")
+
+[node name="Slots" parent="." unique_id=1350864789 instance=ExtResource("1_uvrlg")]

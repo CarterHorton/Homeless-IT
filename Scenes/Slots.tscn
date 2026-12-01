@@ -1,29 +1,35 @@
 [gd_scene format=3 uid="uid://bud7gut5176u3"]
 
 [ext_resource type="Texture2D" uid="uid://bewvey31agmwo" path="res://Assets/SlotMachineParts/RAM.png" id="1_21s4o"]
+[ext_resource type="Script" uid="uid://bxvjttx3x64rc" path="res://Scripts/slots.gd" id="1_xxhd7"]
 [ext_resource type="Texture2D" uid="uid://bt71j2o2d7a33" path="res://Assets/SlotMachineParts/Drive.png" id="2_bxlmm"]
 [ext_resource type="Texture2D" uid="uid://bafo5advuiaoo" path="res://Assets/SlotMachineParts/CPU.png" id="3_yvvf8"]
 [ext_resource type="Texture2D" uid="uid://dv61ptr1318ib" path="res://Assets/SlotMachine.png" id="4_xxhd7"]
 [ext_resource type="Texture2D" uid="uid://btwoolqnxbo62" path="res://Assets/SlotMachineParts/CPUCooler.png" id="5_yvvf8"]
 [ext_resource type="Texture2D" uid="uid://b8vdf3lugs1rj" path="res://Assets/SlotMachineParts/Battery.png" id="6_xxhd7"]
 
-[node name="Node2D" type="Node2D" unique_id=1350864789]
+[node name="Slots" type="Node2D" unique_id=1350864789]
+script = ExtResource("1_xxhd7")
 
 [node name="Ram" type="Sprite2D" parent="." unique_id=873638809]
-z_index = 10
-texture_filter = 1
-texture = ExtResource("1_21s4o")
-
-[node name="Drive" type="Sprite2D" parent="." unique_id=87935715]
+visible = false
 z_index = 10
 texture_filter = 1
 position = Vector2(34, 0)
+texture = ExtResource("1_21s4o")
+
+[node name="Drive" type="Sprite2D" parent="." unique_id=87935715]
+visible = false
+z_index = 10
+texture_filter = 1
+position = Vector2(51, 0)
 texture = ExtResource("2_bxlmm")
 
 [node name="Cpu" type="Sprite2D" parent="." unique_id=777892846]
+visible = false
 z_index = 10
 texture_filter = 1
-position = Vector2(-35, 0)
+position = Vector2(-45, 0)
 texture = ExtResource("3_yvvf8")
 
 [node name="SlotMachine" type="Sprite2D" parent="." unique_id=1612488457]
@@ -32,11 +38,12 @@ texture_filter = 1
 texture = ExtResource("4_xxhd7")
 
 [node name="CpuCooler" type="Sprite2D" parent="." unique_id=622255087]
+visible = false
 texture_filter = 1
-position = Vector2(-85, -2)
+position = Vector2(-35, 0)
 texture = ExtResource("5_yvvf8")
 
 [node name="Battery" type="Sprite2D" parent="." unique_id=720923697]
+visible = false
 texture_filter = 1
-position = Vector2(99, -1)
 texture = ExtResource("6_xxhd7")
