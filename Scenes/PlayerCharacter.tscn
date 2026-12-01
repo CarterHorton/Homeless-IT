@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b60ec2qd7vecm"]
 
 [ext_resource type="Script" uid="uid://dcxxi6gj2is7v" path="res://Scripts/PlayerCharacter.gd" id="1_5gnj7"]
+[ext_resource type="Script" uid="uid://20eh04f55a2l" path="res://Scripts/PlayerController.gd" id="1_fkgr2"]
 [ext_resource type="PackedScene" uid="uid://bud7gut5176u3" path="res://Scenes/Slots.tscn" id="1_uvrlg"]
 [ext_resource type="Texture2D" uid="uid://diue34jrp0am7" path="res://Assets/PlayerSprites/Player16.png" id="1_v7sut"]
 [ext_resource type="Texture2D" uid="uid://cvu1g28a24g55" path="res://Assets/PlayerSprites/Player16_WalkLeft.png" id="2_mdaju"]
@@ -490,6 +491,7 @@ radius = 4.0
 height = 8.0
 
 [node name="Players" type="Node2D" unique_id=1737794176 groups=["Player"]]
+script = ExtResource("1_fkgr2")
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=2077094094 groups=["Player"]]
 collision_mask = 255
@@ -512,4 +514,5 @@ zoom = Vector2(4, 4)
 position = Vector2(0, 1)
 shape = SubResource("CapsuleShape2D_1euqg")
 
-[node name="Slots" parent="." unique_id=1350864789 instance=ExtResource("1_uvrlg")]
+[node name="Slots" parent="CharacterBody2D" unique_id=1350864789 instance=ExtResource("1_uvrlg")]
+visible = false

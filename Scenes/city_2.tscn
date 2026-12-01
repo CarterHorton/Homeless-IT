@@ -6985,6 +6985,7 @@ tile_map_data = PackedByteArray("AAAUAPX/AAAXAA8AAAAUAPL/AAAXAA4AAAATAPL/AAAWAA4
 tile_set = SubResource("TileSet_1euqg")
 
 [node name="Player" parent="MainTiles" unique_id=1737794176 instance=ExtResource("3_3tsjc")]
+unique_name_in_owner = true
 z_index = 20
 position = Vector2(41, -1)
 

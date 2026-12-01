@@ -9,7 +9,7 @@ extends Node2D
 const LEFT_POS = -35
 const RIGHT_POS = 34
 const SPINS = 25
-var timeoutTimer = 0.05
+const timeoutTimerInit = 0.05
 
 # Have an array with all of the objects.
 # Randomly take one off. and put it on a stack
@@ -27,6 +27,7 @@ func _process(delta: float) -> void:
 
 # Function to spin the slots and return the 3 choices it picked
 func spin():
+	var timeoutTimer = timeoutTimerInit
 	self.show()
 	var slots = [CPU, Drive, CpuCooler, Battery, RAM]
 	var ActualParts = []
