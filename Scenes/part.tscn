@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://b38h55711l88t"]
 
 [ext_resource type="Script" uid="uid://5xomrxrpkw32" path="res://Scripts/NodePart.gd" id="1_omqa0"]
+[ext_resource type="Texture2D" uid="uid://rxgmmvp1qqx0" path="res://Assets/SlotMachineParts/RAMInv.png" id="2_gsj5f"]
 
 [node name="Part" type="Node2D" unique_id=2109967096]
+texture_filter = 1
 script = ExtResource("1_omqa0")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2022105948]
+texture = ExtResource("2_gsj5f")
