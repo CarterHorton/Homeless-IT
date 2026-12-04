@@ -6989,7 +6989,10 @@ unique_name_in_owner = true
 z_index = 20
 position = Vector2(41, -1)
 
-[node name="Dumpster" parent="." unique_id=364062589 instance=ExtResource("5_mbnm7")]
+[node name="Dumpster" parent="MainTiles" unique_id=364062589 instance=ExtResource("5_mbnm7")]
+position = Vector2(229, -196)
+
+[node name="Dumpster" parent="." unique_id=1968540394 instance=ExtResource("5_mbnm7")]
 position = Vector2(-241, -209)
 
 [connection signal="body_entered" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_entered"]
