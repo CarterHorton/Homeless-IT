@@ -7,7 +7,9 @@
 class_name part;
 
 # Instance Variables
-var partID # [CPU, RAM, DRV, COL, BATTERY]
+
+# IMPORTANT - PartID drives the sprite sheet so use the reference exactly
+var partID # [CPU, RAM, DRV, COL, BAT]
 var partLife 	# Life left of the part
 # Calvin mentioned a bag system for inventory
 var bagH	 	# hieght of part in bag
@@ -15,6 +17,13 @@ var bagW		# width of the part in bag
 var associatedSprite
 var isBroken 	# Percent chance to break is tied to partLife
 var partBreakPoint
+const InventoryRefs = {
+	"CPU": "res://Assets/SlotMachineParts/CPUInv.png",
+	"RAM": "res://Assets/SlotMachineParts/RAMInv.png",
+	"BAT": "res://Assets/SlotMachineParts/BatteryInv.png",
+	"COL": "res://Assets/SlotMachineParts/CPUCoolerInv.png",
+	"DRV": "res://Assets/SlotMachineParts/DriveInv.png"
+}
 
 func _init(I_partID: String = "ERR", I_partLife: int = 0, I_bagH: int = 1, I_bagW: int = 1,
 			I_partBreakPoint: int = 10):
@@ -30,11 +39,9 @@ func _init(I_partID: String = "ERR", I_partLife: int = 0, I_bagH: int = 1, I_bag
 	else:
 		print("This should not happen")
 		isBroken = true
+	associatedSprite = InventoryRefs[partID]
 	print("Created New part")
 	print(toString())
-
-func AttachSprite(newSprite):
-	associatedSprite = newSprite
 	
 # Parts drain faster on more complex task
 func usePart(Complexity):
