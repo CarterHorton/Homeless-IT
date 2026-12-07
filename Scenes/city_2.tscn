@@ -6996,6 +6996,9 @@ position = Vector2(-200, -210)
 [node name="Dumpster2" parent="MainTiles" unique_id=364062589 instance=ExtResource("5_mbnm7")]
 position = Vector2(229, -196)
 
+[node name="Dumpster3" parent="MainTiles" unique_id=710835292 instance=ExtResource("5_mbnm7")]
+position = Vector2(39, -27)
+
 [node name="Part" parent="." unique_id=2109967096 instance=ExtResource("6_rxlga")]
 position = Vector2(-581, -329)
 
