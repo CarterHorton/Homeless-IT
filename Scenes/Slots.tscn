@@ -62,3 +62,11 @@ texture = ExtResource("6_xxhd7")
 visible = false
 scale = Vector2(30.03, 30.03)
 texture = SubResource("PlaceholderTexture2D_deahs")
+
+[node name="Label" type="Label" parent="." unique_id=1283169406]
+offset_left = -104.0
+offset_top = 32.0
+offset_right = 111.0
+offset_bottom = 55.0
+text = "Press Space to Finalize Part!"
+horizontal_alignment = 1

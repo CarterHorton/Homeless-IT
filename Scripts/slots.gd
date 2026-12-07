@@ -7,6 +7,7 @@ extends Node2D
 @onready var Battery = $Parts/Battery
 @onready var RAM = $Parts/Ram
 @onready var Trash = $Parts/Trash
+var spacePressed = false
 const LEFT_POS = -35
 const RIGHT_POS = 34
 const SPINS = 10
@@ -32,30 +33,37 @@ func spin():
 	var timeoutTimer = timeoutTimerInit
 	self.show() # Show the slot machine
 	var slots = []
-	var ActualParts
+	var ActualParts = [null, null, null] 
 	# Iterate for the number of spins before returning what it lands on
-	for i in range(SPINS):
+	while ActualParts[2]==null:
 		#slots.shuffle() # randomize positions in array
-		timeoutTimer += 0.01
+		timeoutTimer += 0
+
 		for j in range(4):
 			# parts go left to right with spacing defined in variables
 			slots.append(randomPart())
-			if j == 0:
+			if j == 0 && ActualParts[0]==null:
 				slots[j].show()
 				slots[j].position.x = LEFT_POS
-			elif j == 1:
+			elif j == 1 && ActualParts[1]==null:
 				slots[j].show()
 				slots[j].position.x = 0
-			elif j == 2:
+			elif j == 2 && ActualParts[2]==null:
 				slots[j].show()
 				slots[j].position.x = RIGHT_POS
-				
+		if spacePressed==true:
+			spacePressed=false
+			if ActualParts[0]==null:
+				ActualParts[0]=slots[0]
+			elif ActualParts[1]==null:
+				ActualParts[1]=slots[1]
+			else:
+				ActualParts[2]=slots[2]
 		await get_tree().create_timer(timeoutTimer).timeout
 		# On last spend add the data to ActualParts
-		if i != SPINS - 1:
-			slots.clear()
+		slots.clear()
 	await get_tree().create_timer(1).timeout # leave it up for a sec
-	ActualParts=setParts(slots)
+	ActualParts=setParts(ActualParts)
 	self.hide() # hide the slots
 	return ActualParts # return the sprites themselves (Should prolly change)
 	
@@ -117,7 +125,11 @@ func setParts(slots):
 		output = [[slots[0].get_meta("name"),0],[slots[1].get_meta("name"),0],[slots[2].get_meta("name"),0]]
 	get_tree().call_group("temp","queue_free")
 	return output
-	
+
+
+func _input(event):
+	if event.is_action_pressed("Space"):
+		spacePressed = true
 		
 		
 		
