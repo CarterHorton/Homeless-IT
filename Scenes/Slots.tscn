@@ -67,3 +67,10 @@ visible = false
 texture_filter = 1
 scale = Vector2(31.945, 31.945)
 texture = SubResource("PlaceholderTexture2D_deahs")
+
+[node name="Label" type="Label" parent="." unique_id=1010577248]
+offset_left = -90.0
+offset_top = 38.0
+offset_right = 86.0
+offset_bottom = 61.0
+text = "Press Space to Gamble"
