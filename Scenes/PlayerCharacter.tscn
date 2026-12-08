@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://bald0hak7thda" path="res://Assets/PlayerSprites/Player16_WalkUpLeft.png" id="8_lxmjj"]
 [ext_resource type="Texture2D" uid="uid://dl02xrc44v1r5" path="res://Assets/PlayerSprites/Player16_WalkUpRight.png" id="9_uk32v"]
 [ext_resource type="PackedScene" uid="uid://noup1lqsohbm" path="res://Scenes/server.tscn" id="13_qg2eu"]
+[ext_resource type="PackedScene" uid="uid://dbmctxjt0o1ge" path="res://Scenes/serverSelector.tscn" id="14_lxmjj"]
 
 [sub_resource type="Animation" id="Animation_c8bqh"]
 resource_name = "Idle"
@@ -487,10 +488,6 @@ animations = [{
 "speed": 2.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1euqg"]
-radius = 4.0
-height = 8.0
-
 [sub_resource type="LabelSettings" id="LabelSettings_knlnu"]
 font_size = 12
 outline_size = 1
@@ -498,6 +495,10 @@ outline_size = 1
 [sub_resource type="LabelSettings" id="LabelSettings_rq1h3"]
 font_size = 28
 font_color = Color(0.95686275, 0.23921569, 0.23529412, 1)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1euqg"]
+radius = 4.0
+height = 8.0
 
 [node name="Players" type="Node2D" unique_id=1737794176 groups=["Player"]]
 script = ExtResource("1_fkgr2")
@@ -519,21 +520,14 @@ frame = 1
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=2100271145]
 zoom = Vector2(4, 4)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=999728246]
-position = Vector2(0, 1)
-shape = SubResource("CapsuleShape2D_1euqg")
-
-[node name="Slots" parent="CharacterBody2D" unique_id=1350864789 instance=ExtResource("1_uvrlg")]
-visible = false
-
-[node name="Label" type="Label" parent="CharacterBody2D" unique_id=1001861008]
+[node name="Label" type="Label" parent="CharacterBody2D/Camera2D" unique_id=1001861008]
 offset_left = -142.0
 offset_top = -79.0
-offset_bottom = -65.0
+offset_bottom = -62.0
 text = "MONEY: $50"
 label_settings = SubResource("LabelSettings_knlnu")
 
-[node name="BreakLabel" type="Label" parent="CharacterBody2D" unique_id=499430570]
+[node name="BreakLabel" type="Label" parent="CharacterBody2D/Camera2D" unique_id=499430570]
 offset_left = -144.0
 offset_top = -56.0
 offset_right = 144.0
@@ -541,4 +535,17 @@ offset_bottom = -1.0
 label_settings = SubResource("LabelSettings_rq1h3")
 horizontal_alignment = 1
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=999728246]
+position = Vector2(0, 1)
+shape = SubResource("CapsuleShape2D_1euqg")
+
+[node name="Slots" parent="CharacterBody2D" unique_id=1350864789 instance=ExtResource("1_uvrlg")]
+visible = false
+
 [node name="Server" parent="." unique_id=1717871085 instance=ExtResource("13_qg2eu")]
+
+[node name="Control" parent="." unique_id=361412629 instance=ExtResource("14_lxmjj")]
+offset_left = -139.0
+offset_top = -74.0
+offset_right = -139.0
+offset_bottom = -74.0

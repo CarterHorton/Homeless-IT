@@ -2,8 +2,8 @@ extends Node2D
 
 @onready var Player = $CharacterBody2D
 @onready var TestServer = $Server
-@onready var MoneyLabel = $CharacterBody2D/Label
-@onready var BreakLabel = $CharacterBody2D/BreakLabel
+@onready var MoneyLabel = $CharacterBody2D/Camera2D/Label
+@onready var BreakLabel = $CharacterBody2D/Camera2D/BreakLabel
 var money = 0
 var servers = {}
 # Name, RunTime, Makes, Complexity
@@ -21,6 +21,11 @@ var computeOptions = {
 		"Broken": {
 			"runTime": 1,
 			"makes":   0,
+			"complexity": 0
+		},
+		"Nothing": {
+			"runTime": 1,
+			"makes": 0,
 			"complexity": 0
 		}
 	}# Options the servers can run
