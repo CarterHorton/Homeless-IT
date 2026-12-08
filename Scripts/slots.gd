@@ -1,14 +1,16 @@
 extends Node2D
 
 
-@onready var CPU = $Cpu
-@onready var Drive = $Drive
-@onready var CpuCooler = $CpuCooler
-@onready var Battery = $Battery
-@onready var RAM = $Ram
+@onready var CPU = $Parts/Cpu
+@onready var Drive = $Parts/Drive
+@onready var CpuCooler = $Parts/CpuCooler
+@onready var Battery = $Parts/Battery
+@onready var RAM = $Parts/Ram
+@onready var Trash = $Parts/Trash
+var spacePressed = false
 const LEFT_POS = -35
 const RIGHT_POS = 34
-const SPINS = 25
+const SPINS = 10
 const timeoutTimerInit = 0.05
 
 @export var CPUItem: InvItem
@@ -36,40 +38,45 @@ func spin():
 	# Create a temporary timout so we can have the slots slow down
 	var timeoutTimer = timeoutTimerInit
 	self.show() # Show the slot machine
-	var slots = [CPU, Drive, CpuCooler, Battery, RAM]
-	var ActualParts = []
+	var slots = []
+	var ActualParts = [null, null, null] 
 	# Iterate for the number of spins before returning what it lands on
-	for i in range(SPINS):
-		slots.shuffle() # randomize positions in array
-		timeoutTimer += 0.01
-		for j in range(len(slots)):
+	while ActualParts[2]==null:
+		#slots.shuffle() # randomize positions in array
+		timeoutTimer += 0
+
+		for j in range(4):
 			# parts go left to right with spacing defined in variables
-			if j == 0:
+			slots.append(randomPart())
+			if j == 0 && ActualParts[0]==null:
 				slots[j].show()
 				slots[j].position.x = LEFT_POS
-			elif j == 1:
+			elif j == 1 && ActualParts[1]==null:
 				slots[j].show()
 				slots[j].position.x = 0
-			elif j == 2:
+			elif j == 2 && ActualParts[2]==null:
 				slots[j].show()
 				slots[j].position.x = RIGHT_POS
+		if spacePressed==true:
+			spacePressed=false
+			if ActualParts[0]==null:
+				ActualParts[0]=slots[0]
+			elif ActualParts[1]==null:
+				ActualParts[1]=slots[1]
 			else:
-				slots[j].hide()
+				ActualParts[2]=slots[2]
 		await get_tree().create_timer(timeoutTimer).timeout
 		# On last spend add the data to ActualParts
-		if i == SPINS - 1:
-			ActualParts.append(slots[0])
-			ActualParts.append(slots[1])
-			ActualParts.append(slots[2])
+		slots.clear()
 	await get_tree().create_timer(1).timeout # leave it up for a sec
+	ActualParts=setParts(ActualParts)
 	self.hide() # hide the slots
 	return ActualParts # return the sprites themselves (Should prolly change)
-<<<<<<< Updated upstream
-=======
+
 	
 func randomPart():
 	#get random number. Return corrosponding part
-	var part = randi_range(0,10)
+	var part = randi_range(1,10)
 	var copy
 	match part:
 		1: 
@@ -154,21 +161,3 @@ func _input(event):
 	if event.is_action_pressed("Space"):
 		spacePressed = true
 		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
->>>>>>> Stashed changes
