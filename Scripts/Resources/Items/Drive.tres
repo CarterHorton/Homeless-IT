@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://bjabmwj1ouebn"]
+
+[ext_resource type="Script" uid="uid://b011tlm7loc7j" path="res://Scripts/Resources/InventoryItem.gd" id="1_ybxjg"]
+[ext_resource type="Texture2D" uid="uid://4d28r2187qk4" path="res://Assets/SlotMachineParts/DriveInv.png" id="2_2hdt4"]
+
+[resource]
+script = ExtResource("1_ybxjg")
+name = "Drive"
+texture = ExtResource("2_2hdt4")
+metadata/_custom_type_script = "uid://b011tlm7loc7j"

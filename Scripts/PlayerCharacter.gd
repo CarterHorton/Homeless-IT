@@ -69,8 +69,7 @@ func spinWheel():
 	canMove = true
 	return output
 	
-	
-	
+
 	
 	
 	

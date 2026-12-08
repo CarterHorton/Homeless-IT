@@ -14,4 +14,8 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.get_groups().has(&"Player"):
-		print(await Player.spinWheel())
+		var output = await Player.spinWheel()
+		#print(output)
+		for i in range(len(output)):
+			#print(output[i])
+			Player.collect(output[i])

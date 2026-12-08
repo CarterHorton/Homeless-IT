@@ -6,12 +6,14 @@
 [ext_resource type="Texture2D" uid="uid://diue34jrp0am7" path="res://Assets/PlayerSprites/Player16.png" id="1_v7sut"]
 [ext_resource type="Texture2D" uid="uid://cvu1g28a24g55" path="res://Assets/PlayerSprites/Player16_WalkLeft.png" id="2_mdaju"]
 [ext_resource type="Texture2D" uid="uid://dish8ci0r7h21" path="res://Assets/PlayerSprites/Player16_WalkDown.png" id="2_vjvuw"]
+[ext_resource type="Resource" uid="uid://dodtp2gxixwt0" path="res://Scripts/Resources/playerInv.tres" id="3_lxmjj"]
 [ext_resource type="Texture2D" uid="uid://bw77yun45y0u5" path="res://Assets/PlayerSprites/Player16_WalkRight.png" id="3_r4x55"]
 [ext_resource type="Texture2D" uid="uid://dtmsxax2cqms2" path="res://Assets/PlayerSprites/Player16_WalkDownLeft.png" id="3_uvrlg"]
 [ext_resource type="Texture2D" uid="uid://dk73d1jy2tx25" path="res://Assets/PlayerSprites/Player16_WalkDownRight.png" id="4_fkgr2"]
 [ext_resource type="Texture2D" uid="uid://67u3atqjaxoa" path="res://Assets/PlayerSprites/Player16_WalkUp.png" id="7_qg2eu"]
 [ext_resource type="Texture2D" uid="uid://bald0hak7thda" path="res://Assets/PlayerSprites/Player16_WalkUpLeft.png" id="8_lxmjj"]
 [ext_resource type="Texture2D" uid="uid://dl02xrc44v1r5" path="res://Assets/PlayerSprites/Player16_WalkUpRight.png" id="9_uk32v"]
+[ext_resource type="PackedScene" uid="uid://ha5542sl4vw2" path="res://Scenes/InvUI.tscn" id="14_uk32v"]
 
 [sub_resource type="Animation" id="Animation_c8bqh"]
 resource_name = "Idle"
@@ -491,11 +493,13 @@ radius = 4.0
 height = 8.0
 
 [node name="Players" type="Node2D" unique_id=1737794176 groups=["Player"]]
+position = Vector2(-1, 0)
 script = ExtResource("1_fkgr2")
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=2077094094 groups=["Player"]]
 collision_mask = 255
 script = ExtResource("1_5gnj7")
+inv = ExtResource("3_lxmjj")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="CharacterBody2D" unique_id=425906102]
 root_node = NodePath("../..")
@@ -516,3 +520,5 @@ shape = SubResource("CapsuleShape2D_1euqg")
 
 [node name="Slots" parent="CharacterBody2D" unique_id=1350864789 instance=ExtResource("1_uvrlg")]
 visible = false
+
+[node name="InvUI" parent="CharacterBody2D" unique_id=1737897862 instance=ExtResource("14_uk32v")]

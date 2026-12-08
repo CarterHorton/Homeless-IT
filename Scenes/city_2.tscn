@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://b60ec2qd7vecm" path="res://Scenes/PlayerCharacter.tscn" id="3_3tsjc"]
 [ext_resource type="PackedScene" uid="uid://co70k53oxls7" path="res://Scenes/Dumpster.tscn" id="5_mbnm7"]
 [ext_resource type="PackedScene" uid="uid://b38h55711l88t" path="res://Scenes/part.tscn" id="6_rxlga"]
+[ext_resource type="PackedScene" uid="uid://ha5542sl4vw2" path="res://Scenes/InvUI.tscn" id="7_3w7dx"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yulqo"]
 texture = ExtResource("1_fatdc")
@@ -6998,6 +6999,20 @@ position = Vector2(229, -196)
 
 [node name="Part" parent="." unique_id=2109967096 instance=ExtResource("6_rxlga")]
 position = Vector2(-581, -329)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1546810416]
+
+[node name="InvUI" parent="CanvasLayer" unique_id=1737897862 instance=ExtResource("7_3w7dx")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -234.99997
+offset_top = -170.0
+offset_right = -86.99997
+offset_bottom = -57.0
+scale = Vector2(3.16, 3.16)
 
 [connection signal="body_entered" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_entered"]
 [connection signal="body_exited" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_exited"]

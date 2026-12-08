@@ -2,14 +2,32 @@
 
 [ext_resource type="Texture2D" uid="uid://bewvey31agmwo" path="res://Assets/SlotMachineParts/RAM.png" id="1_21s4o"]
 [ext_resource type="Script" uid="uid://bxvjttx3x64rc" path="res://Scripts/slots.gd" id="1_xxhd7"]
+[ext_resource type="Resource" uid="uid://dpdv5n4aoy7ph" path="res://Scripts/Resources/Items/CPU.tres" id="2_5cphw"]
 [ext_resource type="Texture2D" uid="uid://bt71j2o2d7a33" path="res://Assets/SlotMachineParts/Drive.png" id="2_bxlmm"]
+[ext_resource type="Resource" uid="uid://bjabmwj1ouebn" path="res://Scripts/Resources/Items/Drive.tres" id="3_yv6km"]
 [ext_resource type="Texture2D" uid="uid://bafo5advuiaoo" path="res://Assets/SlotMachineParts/CPU.png" id="3_yvvf8"]
+[ext_resource type="Resource" uid="uid://bvdv4c7obivb2" path="res://Scripts/Resources/Items/CPUCooler.tres" id="4_58dxk"]
 [ext_resource type="Texture2D" uid="uid://dv61ptr1318ib" path="res://Assets/SlotMachine.png" id="4_xxhd7"]
+[ext_resource type="Resource" uid="uid://crp25o5tofwsr" path="res://Scripts/Resources/Items/Battery.tres" id="5_o4uw2"]
 [ext_resource type="Texture2D" uid="uid://btwoolqnxbo62" path="res://Assets/SlotMachineParts/CPUCooler.png" id="5_yvvf8"]
+[ext_resource type="Resource" uid="uid://ph8ookr4sis3" path="res://Scripts/Resources/Items/RAM.tres" id="6_2ndc4"]
 [ext_resource type="Texture2D" uid="uid://b8vdf3lugs1rj" path="res://Assets/SlotMachineParts/Battery.png" id="6_xxhd7"]
+<<<<<<< Updated upstream
+=======
+[ext_resource type="Resource" uid="uid://b5e8upj5nlrgo" path="res://Scripts/Resources/Items/Trash.tres" id="7_i2cvk"]
+[ext_resource type="Texture2D" uid="uid://uuss8b3lfblc" path="res://Assets/Dumpster.png" id="8_t1ltf"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_deahs"]
+>>>>>>> Stashed changes
 
 [node name="Slots" type="Node2D" unique_id=1350864789]
 script = ExtResource("1_xxhd7")
+CPUItem = ExtResource("2_5cphw")
+DriveItem = ExtResource("3_yv6km")
+CpuCoolerItem = ExtResource("4_58dxk")
+BatteryItem = ExtResource("5_o4uw2")
+RAMItem = ExtResource("6_2ndc4")
+TrashItem = ExtResource("7_i2cvk")
 
 [node name="Ram" type="Sprite2D" parent="." unique_id=873638809]
 visible = false
