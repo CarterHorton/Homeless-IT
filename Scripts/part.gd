@@ -40,14 +40,14 @@ func _init(I_partID: String = "ERR", I_partLife: int = 0, I_bagH: int = 1, I_bag
 		print("This should not happen")
 		isBroken = true
 	associatedSprite = InventoryRefs[partID]
-	print("Created New part")
-	print(toString())
 	
 # Parts drain faster on more complex task
 func usePart(Complexity):
 	if (!isBroken):
 		partLife -= Complexity
 		isBroken = (partLife * randf_range(.5,1)) <= partBreakPoint
+		return isBroken
+	return true # Return that it is broken
 	
 func checkIfBroken():
 	# Should put a breaking sound effect in if it breaks
