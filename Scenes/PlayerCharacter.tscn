@@ -490,6 +490,10 @@ animations = [{
 radius = 4.0
 height = 8.0
 
+[sub_resource type="LabelSettings" id="LabelSettings_knlnu"]
+font_size = 12
+outline_size = 1
+
 [node name="Players" type="Node2D" unique_id=1737794176 groups=["Player"]]
 script = ExtResource("1_fkgr2")
 
@@ -516,3 +520,10 @@ shape = SubResource("CapsuleShape2D_1euqg")
 
 [node name="Slots" parent="CharacterBody2D" unique_id=1350864789 instance=ExtResource("1_uvrlg")]
 visible = false
+
+[node name="Label" type="Label" parent="CharacterBody2D" unique_id=1001861008]
+offset_left = -142.0
+offset_top = -79.0
+offset_bottom = -65.0
+text = "MONEY: $50"
+label_settings = SubResource("LabelSettings_knlnu")
