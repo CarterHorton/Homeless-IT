@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dbj7ulug546gu" path="res://Scenes/workbench.tscn" id="6_evd78"]
 [ext_resource type="PackedScene" uid="uid://b38h55711l88t" path="res://Scenes/part.tscn" id="6_rxlga"]
 [ext_resource type="PackedScene" uid="uid://ha5542sl4vw2" path="res://Scenes/InvUI.tscn" id="7_3w7dx"]
-[ext_resource type="PackedScene" uid="uid://nxsuhwvdff70" path="res://Scenes/PauseMenu.tscn" id="8_evd78"]
+[ext_resource type="PackedScene" uid="uid://b2yxjcjfojbvj" path="res://Scenes/LaptopAssembly.tscn" id="9_7oqb1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yulqo"]
 texture = ExtResource("1_fatdc")
@@ -7023,7 +7023,6 @@ offset_right = -86.99997
 offset_bottom = -57.0
 scale = Vector2(3.16, 3.16)
 
-[node name="PauseMenu" parent="." unique_id=1549101363 instance=ExtResource("8_evd78")]
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=908610991]
 
 [node name="InvUI" parent="CanvasLayer2" unique_id=777483112 instance=ExtResource("7_3w7dx")]
