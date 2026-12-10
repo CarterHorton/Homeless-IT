@@ -18,11 +18,11 @@ var associatedSprite
 var isBroken 	# Percent chance to break is tied to partLife
 var partBreakPoint
 const InventoryRefs = {
-	"CPU": "res://Assets/SlotMachineParts/CPUInv.png",
-	"RAM": "res://Assets/SlotMachineParts/RAMInv.png",
-	"BAT": "res://Assets/SlotMachineParts/BatteryInv.png",
-	"COL": "res://Assets/SlotMachineParts/CPUCoolerInv.png",
-	"DRV": "res://Assets/SlotMachineParts/DriveInv.png"
+	"CPU": "res://Assets/Laptop1/cpu-0003.png",
+	"RAM": "res://Assets/Laptop1/ram-0005.png",
+	"BAT": "res://Assets/Laptop1/battery-sheet-0003.png",
+	"COL": "res://Assets/Laptop1/cpufan-0007.png",
+	"DRV": "res://Assets/Laptop1/drive-sheet-0004.png"
 }
 
 func _init(I_partID: String = "ERR", I_partLife: int = 0, I_bagH: int = 1, I_bagW: int = 1,
