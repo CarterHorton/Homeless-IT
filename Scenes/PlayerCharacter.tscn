@@ -500,6 +500,7 @@ radius = 4.0
 height = 8.0
 
 [node name="Players" type="Node2D" unique_id=1737794176 groups=["Player"]]
+position = Vector2(-1, 0)
 script = ExtResource("1_fkgr2")
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=2077094094 groups=["Player"]]

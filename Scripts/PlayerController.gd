@@ -36,6 +36,7 @@ var computeRunning = {} # Where we track if a computer is running
 var isServerOn = false
 var UI_SelectedServer = 0
 
+@export var inv: Inv = preload("res://Scripts/Resources/playerInv.tres")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	UpdateMoneyLabel()
@@ -108,3 +109,11 @@ func breakServer():
 	BreakLabel.text = "A SERVER BROKE!!!"
 	await get_tree().create_timer(1).timeout # leave it up for a sec
 	BreakLabel.text = ""
+
+func openWorkbench():
+	Player.canMove = false
+	
+	
+func collect(item):
+	inv.insert(item)
+	
