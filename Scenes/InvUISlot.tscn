@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://vly71jfsdx2k" path="res://Scripts/inv_ui_slot.gd" id="1_7xpq4"]
 [ext_resource type="Texture2D" uid="uid://b3msagbgc3qy7" path="res://Assets/inventory/UI_TravelBook_Slot01b.png" id="1_rgcem"]
+[ext_resource type="Resource" uid="uid://dodtp2gxixwt0" path="res://Scripts/Resources/playerInv.tres" id="2_abnby"]
 
 [node name="InvUISlot" type="Panel" unique_id=189423613]
 self_modulate = Color(1, 1, 1, 0)
@@ -9,6 +10,7 @@ custom_minimum_size = Vector2(30, 30)
 offset_right = 30.0
 offset_bottom = 30.0
 script = ExtResource("1_7xpq4")
+inv = ExtResource("2_abnby")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=468257521]
 texture_filter = 1

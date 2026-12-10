@@ -1,22 +1,31 @@
 [gd_scene format=3 uid="uid://bud7gut5176u3"]
 
-[ext_resource type="Texture2D" uid="uid://bewvey31agmwo" path="res://Assets/SlotMachineParts/RAM.png" id="1_21s4o"]
 [ext_resource type="Script" uid="uid://bxvjttx3x64rc" path="res://Scripts/slots.gd" id="1_xxhd7"]
 [ext_resource type="Resource" uid="uid://dpdv5n4aoy7ph" path="res://Scripts/Resources/Items/CPU.tres" id="2_5cphw"]
-[ext_resource type="Texture2D" uid="uid://bt71j2o2d7a33" path="res://Assets/SlotMachineParts/Drive.png" id="2_bxlmm"]
 [ext_resource type="Resource" uid="uid://bjabmwj1ouebn" path="res://Scripts/Resources/Items/Drive.tres" id="3_yv6km"]
-[ext_resource type="Texture2D" uid="uid://bafo5advuiaoo" path="res://Assets/SlotMachineParts/CPU.png" id="3_yvvf8"]
 [ext_resource type="Resource" uid="uid://bvdv4c7obivb2" path="res://Scripts/Resources/Items/CPUCooler.tres" id="4_58dxk"]
 [ext_resource type="Texture2D" uid="uid://dv61ptr1318ib" path="res://Assets/SlotMachine.png" id="4_xxhd7"]
 [ext_resource type="Resource" uid="uid://crp25o5tofwsr" path="res://Scripts/Resources/Items/Battery.tres" id="5_o4uw2"]
-[ext_resource type="Texture2D" uid="uid://btwoolqnxbo62" path="res://Assets/SlotMachineParts/CPUCooler.png" id="5_yvvf8"]
 [ext_resource type="Resource" uid="uid://ph8ookr4sis3" path="res://Scripts/Resources/Items/RAM.tres" id="6_2ndc4"]
-[ext_resource type="Texture2D" uid="uid://b8vdf3lugs1rj" path="res://Assets/SlotMachineParts/Battery.png" id="6_xxhd7"]
 [ext_resource type="Resource" uid="uid://b5e8upj5nlrgo" path="res://Scripts/Resources/Items/Trash.tres" id="7_i2cvk"]
+[ext_resource type="Texture2D" uid="uid://b38v1bvw6qc3m" path="res://Assets/Laptop1/ram-0004.png" id="9_5cphw"]
+[ext_resource type="Texture2D" uid="uid://cotojk00ejm7i" path="res://Assets/Laptop1/drive-sheet-0003.png" id="10_yv6km"]
+[ext_resource type="Texture2D" uid="uid://s2pgx45wjfw1" path="res://Assets/Laptop1/cpu-0003.png" id="11_58dxk"]
+[ext_resource type="Texture2D" uid="uid://d3tj2ovcaygr" path="res://Assets/Laptop1/cpufan-0006.png" id="12_o4uw2"]
+[ext_resource type="Texture2D" uid="uid://66rfaecijjxa" path="res://Assets/Laptop1/battery-sheet-0002.png" id="13_2ndc4"]
+[ext_resource type="Texture2D" uid="uid://dfadb3pfrcmvv" path="res://Assets/Laptop1/trash-sheet-0001.png" id="14_i2cvk"]
 
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_deahs"]
+[sub_resource type="Gradient" id="Gradient_186mx"]
+colors = PackedColorArray(0.7792914, 0.7792914, 0.7792913, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_5k22b"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_rq1h3"]
+noise = SubResource("FastNoiseLite_5k22b")
+color_ramp = SubResource("Gradient_186mx")
 
 [node name="Slots" type="Node2D" unique_id=1350864789]
+z_index = 10
 script = ExtResource("1_xxhd7")
 CPUItem = ExtResource("2_5cphw")
 DriveItem = ExtResource("3_yv6km")
@@ -37,33 +46,44 @@ z_index = -5
 visible = false
 texture_filter = 1
 position = Vector2(34, 0)
-texture = ExtResource("1_21s4o")
+texture = ExtResource("9_5cphw")
 
 [node name="Drive" type="Sprite2D" parent="Parts" unique_id=87935715]
 visible = false
 texture_filter = 1
 position = Vector2(51, 0)
-texture = ExtResource("2_bxlmm")
+texture = ExtResource("10_yv6km")
 
 [node name="Cpu" type="Sprite2D" parent="Parts" unique_id=777892846]
 visible = false
 texture_filter = 1
 position = Vector2(-45, 0)
-texture = ExtResource("3_yvvf8")
+texture = ExtResource("11_58dxk")
 
 [node name="CpuCooler" type="Sprite2D" parent="Parts" unique_id=622255087]
 visible = false
 texture_filter = 1
 position = Vector2(-35, 0)
-texture = ExtResource("5_yvvf8")
+texture = ExtResource("12_o4uw2")
 
 [node name="Battery" type="Sprite2D" parent="Parts" unique_id=720923697]
 visible = false
 texture_filter = 1
-texture = ExtResource("6_xxhd7")
+texture = ExtResource("13_2ndc4")
 
 [node name="Trash" type="Sprite2D" parent="Parts" unique_id=141109834]
 visible = false
 texture_filter = 1
-scale = Vector2(31.945, 31.945)
-texture = SubResource("PlaceholderTexture2D_deahs")
+texture = ExtResource("14_i2cvk")
+
+[node name="Sprite2D" type="Sprite2D" parent="Parts" unique_id=1508728612]
+position = Vector2(1, 2.0000076)
+scale = Vector2(0.23437501, 0.10546875)
+texture = SubResource("NoiseTexture2D_rq1h3")
+
+[node name="Label" type="Label" parent="." unique_id=1010577248]
+offset_left = -90.0
+offset_top = 38.0
+offset_right = 86.0
+offset_bottom = 61.0
+text = "Press Space to Gamble"

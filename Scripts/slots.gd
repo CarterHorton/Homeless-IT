@@ -67,6 +67,9 @@ func spin():
 				ActualParts[2]=slots[2]
 		await get_tree().create_timer(timeoutTimer).timeout
 		# On last spend add the data to ActualParts
+		for slot in slots:
+			if slot != ActualParts[0] and slot != ActualParts[1] and slot != ActualParts[2]:
+				slot.visible = false
 		slots.clear()
 	await get_tree().create_timer(1).timeout # leave it up for a sec
 	ActualParts=setParts(ActualParts)

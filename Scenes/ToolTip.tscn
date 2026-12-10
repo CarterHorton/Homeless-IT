@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bp7vhd70m5axf"]
+
+[ext_resource type="Script" uid="uid://d4jqulcnbqmlr" path="res://Scripts/tool_tip.gd" id="1_wdhw8"]
+[ext_resource type="FontFile" uid="uid://c6l1jw114hgj3" path="res://Assets/monogram/ttf/monogram-extended.ttf" id="2_dxdop"]
+[ext_resource type="FontFile" uid="uid://ce53yk3a3kb6p" path="res://Assets/monogram/ttf/monogram-extended-italic.ttf" id="3_um0cx"]
+
+[node name="PanelContainer" type="PanelContainer" unique_id=1967964539]
+offset_right = 252.0
+offset_bottom = 17.0
+mouse_filter = 2
+script = ExtResource("1_wdhw8")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=90078505]
+layout_mode = 2
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("2_dxdop")
+theme_override_fonts/italics_font = ExtResource("3_um0cx")

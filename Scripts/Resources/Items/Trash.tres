@@ -1,12 +1,10 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://b5e8upj5nlrgo"]
 
 [ext_resource type="Script" uid="uid://b011tlm7loc7j" path="res://Scripts/Resources/InventoryItem.gd" id="1_8bbyu"]
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_dhd1o"]
-size = Vector2(20, 20)
+[ext_resource type="Texture2D" uid="uid://b3b6o1c3aaw2a" path="res://Assets/Laptop1/trash-sheet-0002.png" id="2_ljbi2"]
 
 [resource]
 script = ExtResource("1_8bbyu")
 name = "Trash"
-texture = SubResource("PlaceholderTexture2D_dhd1o")
+texture = ExtResource("2_ljbi2")
 metadata/_custom_type_script = "uid://b011tlm7loc7j"

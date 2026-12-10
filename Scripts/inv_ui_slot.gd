@@ -3,10 +3,11 @@ extends Panel
 
 @onready var itemVisual: Sprite2D = $CenterContainer/Panel/itemDisplay
 @onready var rarity: Label = $CenterContainer/Panel/Label
-var inventory_slot: InvSlot
+@export var inv: Inv
+var inventorySlot: InvSlot
 
 func update(slot: InvSlot):
-	inventory_slot = slot
+	inventorySlot = slot
 	
 	if !slot.item:
 		itemVisual.visible = false
@@ -30,8 +31,30 @@ func update(slot: InvSlot):
 				rarity.add_theme_font_size_override("font_size", 12)
 
 func _get_drag_data(at_position):
-	if inventory_slot == null or inventory_slot.item == null:
+	if inventorySlot == null or inventorySlot.item == null:
 		return null
 		
-	return inventory_slot.item
+	return {"sourceInv": inv,"sourceSlot": inventorySlot}
 	
+func _can_drop_data(at_position: Vector2, data: Variant) -> bool:
+	return data is Dictionary and data.has("sourceInv") and data.has("sourceSlot")
+	
+func _drop_data(at_position: Vector2, data: Variant) -> void:
+	var sourceInv: Inv = data["sourceInv"]
+	var sourceSlot: InvSlot = data["sourceSlot"]
+	
+	if sourceInv==inv and sourceSlot==inventorySlot:
+		return
+		
+	var temp = inventorySlot.item
+	inventorySlot.item = sourceSlot.item
+	sourceSlot.item = temp
+	
+	sourceInv.update.emit()
+	if sourceInv != inv:
+		inv.update.emit()
+func update_slots():
+	if $".".get_parent() == %GridContainer:
+		$"../../..".update_slots()
+	else:
+		$"../..".update_slots()
