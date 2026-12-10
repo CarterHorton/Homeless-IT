@@ -6,7 +6,7 @@ extends CanvasLayer
 func _ready() -> void:
 	visible = false
 	resume_button.pressed.connect(resume)
-	quit_button.pressed.connect(get_tree().quit)
+	quit_button.pressed.connect(quit_to_menu)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("pause"):
@@ -24,3 +24,7 @@ func pause() -> void:
 func resume() -> void:
 	get_tree().paused = false
 	visible = false
+
+func quit_to_menu() -> void:
+	get_tree().paused = false
+	get_tree().change_scene_to_file("res://Scenes/MainMenu.tscn")
