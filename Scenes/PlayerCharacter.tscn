@@ -12,7 +12,6 @@
 [ext_resource type="Texture2D" uid="uid://67u3atqjaxoa" path="res://Assets/PlayerSprites/Player16_WalkUp.png" id="7_qg2eu"]
 [ext_resource type="Texture2D" uid="uid://bald0hak7thda" path="res://Assets/PlayerSprites/Player16_WalkUpLeft.png" id="8_lxmjj"]
 [ext_resource type="Texture2D" uid="uid://dl02xrc44v1r5" path="res://Assets/PlayerSprites/Player16_WalkUpRight.png" id="9_uk32v"]
-[ext_resource type="PackedScene" uid="uid://noup1lqsohbm" path="res://Scenes/server.tscn" id="13_qg2eu"]
 [ext_resource type="PackedScene" uid="uid://dbmctxjt0o1ge" path="res://Scenes/serverSelector.tscn" id="14_lxmjj"]
 
 [sub_resource type="Animation" id="Animation_c8bqh"]
@@ -542,9 +541,7 @@ shape = SubResource("CapsuleShape2D_1euqg")
 [node name="Slots" parent="CharacterBody2D" unique_id=1350864789 instance=ExtResource("1_uvrlg")]
 visible = false
 
-[node name="Server" parent="." unique_id=1717871085 instance=ExtResource("13_qg2eu")]
-
-[node name="Control" parent="." unique_id=361412629 instance=ExtResource("14_lxmjj")]
+[node name="serverSelector" parent="CharacterBody2D" unique_id=361412629 instance=ExtResource("14_lxmjj")]
 offset_left = -139.0
 offset_top = -74.0
 offset_right = -139.0
