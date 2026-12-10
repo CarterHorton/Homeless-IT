@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cq8tid7klld7q"]
+
+[ext_resource type="Script" uid="uid://bqdb60wx6fp5r" path="res://Scripts/main_menu.gd" id="1_tt5f1"]
+[ext_resource type="Texture2D" uid="uid://bgpqpmxnq8hat" path="res://Assets/city_bg.png.png" id="2_853f1"]
+
+[node name="MainMenu" type="Control" unique_id=748881963]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tt5f1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=896325149]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.39215687)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1830466829]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_853f1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1345118228]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1999827536]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1200487072]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Homeless IT"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=236463027]
+layout_mode = 2
+text = "Start"
+
+[node name="ControlsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1497088646]
+layout_mode = 2
+text = "Controls"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1296501547]
+layout_mode = 2
+text = "Quit"
