@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://co70k53oxls7" path="res://Scenes/Dumpster.tscn" id="5_mbnm7"]
 [ext_resource type="PackedScene" uid="uid://b38h55711l88t" path="res://Scenes/part.tscn" id="6_rxlga"]
 [ext_resource type="PackedScene" uid="uid://ha5542sl4vw2" path="res://Scenes/InvUI.tscn" id="7_3w7dx"]
+[ext_resource type="PackedScene" uid="uid://nxsuhwvdff70" path="res://Scenes/PauseMenu.tscn" id="8_evd78"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yulqo"]
 texture = ExtResource("1_fatdc")
@@ -7016,6 +7017,8 @@ offset_top = -170.0
 offset_right = -86.99997
 offset_bottom = -57.0
 scale = Vector2(3.16, 3.16)
+
+[node name="PauseMenu" parent="." unique_id=1549101363 instance=ExtResource("8_evd78")]
 
 [connection signal="body_entered" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_entered"]
 [connection signal="body_exited" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_exited"]
