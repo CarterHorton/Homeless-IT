@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://ph8ookr4sis3"]
 
 [ext_resource type="Script" uid="uid://b011tlm7loc7j" path="res://Scripts/Resources/InventoryItem.gd" id="1_mbqt2"]
-[ext_resource type="Texture2D" uid="uid://rxgmmvp1qqx0" path="res://Assets/SlotMachineParts/RAMInv.png" id="2_mbqt2"]
+[ext_resource type="Texture2D" uid="uid://pcv44hf4fni0" path="res://Assets/Laptop1/ram-0005.png" id="2_mbqt2"]
 
 [resource]
 script = ExtResource("1_mbqt2")
