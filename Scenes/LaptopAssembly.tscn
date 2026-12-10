@@ -39,6 +39,7 @@ offset_right = 96.0
 offset_bottom = 135.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "RAM"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/RAM" unique_id=1572159936]
 modulate = Color(1, 1, 1, 0.28235295)
@@ -53,6 +54,7 @@ offset_right = 247.0
 offset_bottom = 46.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "CPU"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/CPU" unique_id=426608367]
 modulate = Color(1, 1, 1, 0.40392157)
@@ -67,6 +69,7 @@ offset_right = 395.0
 offset_bottom = 150.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "Drive"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/Drive" unique_id=1681100682]
 modulate = Color(1, 1, 1, 0.4)
@@ -81,6 +84,7 @@ offset_right = 345.0
 offset_bottom = 271.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "Battery"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/Battery" unique_id=1989551526]
 self_modulate = Color(1, 1, 1, 0.4)
@@ -95,21 +99,22 @@ offset_right = 161.0
 offset_bottom = 271.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "CPUCooler"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/CPUCooler" unique_id=1164323250]
 modulate = Color(1, 1, 1, 0.4)
 position = Vector2(15, 13)
 texture = ExtResource("7_1h2ls")
 
-[node name="Button" type="Button" parent="." unique_id=56718876]
+[node name="Assembly" type="Button" parent="." unique_id=56718876]
 layout_mode = 0
-offset_left = 238.0
-offset_top = 205.0
-offset_right = 325.0
-offset_bottom = 236.0
+offset_left = 235.0
+offset_top = 188.0
+offset_right = 328.0
+offset_bottom = 219.0
 text = "Assemble!"
 
-[node name="Button2" type="Button" parent="." unique_id=2100738661]
+[node name="Exit" type="Button" parent="." unique_id=2100738661]
 layout_mode = 0
 offset_left = 518.0
 offset_top = 327.0
@@ -118,4 +123,5 @@ offset_bottom = 358.0
 text = "Exit
 "
 
-[connection signal="pressed" from="Button2" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="Assembly" to="." method="_on_assembly_pressed"]
+[connection signal="pressed" from="Exit" to="." method="_on_exit_pressed"]
