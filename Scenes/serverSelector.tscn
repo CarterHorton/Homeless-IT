@@ -72,9 +72,21 @@ text = "AI Server"
 [node name="PanelContainer" parent="VBoxContainer/AI" unique_id=714538571 instance=ExtResource("2_1gxk3")]
 layout_mode = 0
 
+[node name="Next" type="Button" parent="VBoxContainer" unique_id=674485250]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_jnsys")
+text = "Next"
+
+[node name="Back" type="Button" parent="VBoxContainer" unique_id=648627580]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_jnsys")
+text = "Back"
+
 [connection signal="mouse_entered" from="VBoxContainer/Web" to="VBoxContainer/Web/PanelContainer" method="_on_web_mouse_entered"]
 [connection signal="mouse_exited" from="VBoxContainer/Web" to="VBoxContainer/Web/PanelContainer" method="_on_web_mouse_exited"]
 [connection signal="pressed" from="VBoxContainer/Web" to="." method="_on_web_pressed"]
 [connection signal="mouse_entered" from="VBoxContainer/AI" to="VBoxContainer/AI/PanelContainer" method="_on_ai_mouse_entered"]
 [connection signal="mouse_exited" from="VBoxContainer/AI" to="VBoxContainer/AI/PanelContainer" method="_on_ai_mouse_exited"]
 [connection signal="pressed" from="VBoxContainer/AI" to="." method="_on_ai_pressed"]
+[connection signal="pressed" from="VBoxContainer/Next" to="." method="_on_next_pressed"]
+[connection signal="pressed" from="VBoxContainer/Back" to="." method="_on_back_pressed"]

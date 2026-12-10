@@ -38,17 +38,8 @@ var UI_SelectedServer = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	# Testing creation of a new server
-	var tempCPU = part.new("CPU", 100)
-	var tempRAM = part.new("RAM", 70)
-	var tempDRV = part.new("DRV", 110)
-	var tempBAT = part.new("BAT", 60)
-	var tempCOL = part.new("COL", 80)
-	var server1 = server.new("TestServer",tempCPU, tempRAM, tempDRV, tempBAT, tempCOL)
-	servers[server1] = "Nothing"
 	UpdateMoneyLabel()
 	serverSelector.btnClicked.connect(_on_option_selected)
-	pass # Replace with function body.
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -60,8 +51,15 @@ func _process(delta: float) -> void:
 	serverSelector.visible = isServerOn
 
 func _on_option_selected(newActivity):
-	print("Setting to " + newActivity)
-	servers[servers.keys()[UI_SelectedServer]] = newActivity
+	if newActivity == "Next" and UI_SelectedServer < len(servers) - 1:
+		print("Next")
+		UI_SelectedServer += 1
+	elif newActivity == "Back" and UI_SelectedServer > 0:
+		print("Back")
+		UI_SelectedServer -= 1
+	elif newActivity != "Next" and newActivity != "Back":
+		print("Assigning to " + newActivity)
+		servers[servers.keys()[UI_SelectedServer]] = newActivity
 	runServerUI() # Update the UI
 
 func runServerUI():
@@ -83,7 +81,9 @@ func runCompute():
 		if !computeRunning.has(server) and servers[server] != "Broken":
 			runServer(server, computeOptions[servers[server]])
 				
-
+func addNewServer(newServer):
+	servers[newServer] = "Nothing"
+	
 func spinWheel():
 	return await Player.spinWheel()
 	

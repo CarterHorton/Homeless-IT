@@ -36,3 +36,11 @@ func _on_web_pressed() -> void:
 
 func _on_ai_pressed() -> void:
 	btnClicked.emit("AI")
+
+
+func _on_next_pressed() -> void:
+	btnClicked.emit("Next")
+
+
+func _on_back_pressed() -> void:
+	btnClicked.emit("Back")
