@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dbj7ulug546gu"]
+
+[ext_resource type="Script" uid="uid://cut5bxvmfb5hu" path="res://Scripts/workbench.gd" id="1_ec281"]
+[ext_resource type="Texture2D" uid="uid://bmdboxdi0wtdc" path="res://Assets/workbench.png" id="1_sv332"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ec281"]
+size = Vector2(38, 30)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cyix1"]
+size = Vector2(48, 39)
+
+[node name="workbench" type="StaticBody2D" unique_id=1839230823]
+script = ExtResource("1_ec281")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1184339196]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_ec281")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2125742923]
+texture_filter = 1
+texture = ExtResource("1_sv332")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=192456774]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1623011143]
+position = Vector2(1, 1.5)
+shape = SubResource("RectangleShape2D_cyix1")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]

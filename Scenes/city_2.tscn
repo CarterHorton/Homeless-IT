@@ -5,7 +5,10 @@
 [ext_resource type="Texture2D" uid="uid://cvm0lsjswfd2o" path="res://Assets/Tilesheets(Indoors)/roguelikeIndoor_transparent.png" id="2_yulqo"]
 [ext_resource type="PackedScene" uid="uid://b60ec2qd7vecm" path="res://Scenes/PlayerCharacter.tscn" id="3_3tsjc"]
 [ext_resource type="PackedScene" uid="uid://co70k53oxls7" path="res://Scenes/Dumpster.tscn" id="5_mbnm7"]
+[ext_resource type="PackedScene" uid="uid://dbj7ulug546gu" path="res://Scenes/workbench.tscn" id="6_evd78"]
 [ext_resource type="PackedScene" uid="uid://b38h55711l88t" path="res://Scenes/part.tscn" id="6_rxlga"]
+[ext_resource type="PackedScene" uid="uid://ha5542sl4vw2" path="res://Scenes/InvUI.tscn" id="7_3w7dx"]
+[ext_resource type="PackedScene" uid="uid://b2yxjcjfojbvj" path="res://Scenes/LaptopAssembly.tscn" id="9_7oqb1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yulqo"]
 texture = ExtResource("1_fatdc")
@@ -6996,8 +6999,49 @@ position = Vector2(-200, -210)
 [node name="Dumpster2" parent="MainTiles" unique_id=364062589 instance=ExtResource("5_mbnm7")]
 position = Vector2(229, -196)
 
+[node name="Dumpster3" parent="MainTiles" unique_id=1573635630 instance=ExtResource("5_mbnm7")]
+position = Vector2(39, -28)
+
+[node name="workbench" parent="MainTiles" unique_id=1839230823 instance=ExtResource("6_evd78")]
+position = Vector2(101, -33)
+scale = Vector2(0.6508382, 0.65686387)
+
 [node name="Part" parent="." unique_id=2109967096 instance=ExtResource("6_rxlga")]
 position = Vector2(-581, -329)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1546810416]
+
+[node name="InvUI" parent="CanvasLayer" unique_id=1737897862 instance=ExtResource("7_3w7dx")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -234.99997
+offset_top = -170.0
+offset_right = -86.99997
+offset_bottom = -57.0
+scale = Vector2(3.16, 3.16)
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=908610991]
+
+[node name="InvUI" parent="CanvasLayer2" unique_id=777483112 instance=ExtResource("7_3w7dx")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -547.0
+offset_top = -179.0
+offset_right = -399.0
+offset_bottom = -66.0
+scale = Vector2(3.16, 3.16)
+
+[node name="LaptopAssembly" parent="CanvasLayer2" unique_id=1873603397 instance=ExtResource("9_7oqb1")]
+offset_left = 534.0
+offset_top = 133.0
+offset_right = 534.0
+offset_bottom = 133.0
 
 [connection signal="body_entered" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_entered"]
 [connection signal="body_exited" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_exited"]

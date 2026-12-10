@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dm2ol6uqr46i"]
+
+[ext_resource type="Script" uid="uid://vly71jfsdx2k" path="res://Scripts/inv_ui_slot.gd" id="1_7xpq4"]
+[ext_resource type="Texture2D" uid="uid://b3msagbgc3qy7" path="res://Assets/inventory/UI_TravelBook_Slot01b.png" id="1_rgcem"]
+[ext_resource type="Resource" uid="uid://dodtp2gxixwt0" path="res://Scripts/Resources/playerInv.tres" id="2_abnby"]
+
+[node name="InvUISlot" type="Panel" unique_id=189423613]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(30, 30)
+offset_right = 30.0
+offset_bottom = 30.0
+script = ExtResource("1_7xpq4")
+inv = ExtResource("2_abnby")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=468257521]
+texture_filter = 1
+texture = ExtResource("1_rgcem")
+centered = false
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=991603744]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 0
+offset_right = 30.0
+offset_bottom = 30.0
+
+[node name="Panel" type="Panel" parent="CenterContainer" unique_id=464729456]
+layout_mode = 2
+
+[node name="itemDisplay" type="Sprite2D" parent="CenterContainer/Panel" unique_id=1648088785]
+
+[node name="Label" type="Label" parent="CenterContainer/Panel" unique_id=937137246]
+layout_mode = 0
+offset_left = -26.0
+offset_right = 27.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0.7882353, 0.2509804, 0.96862745, 1)
+theme_override_constants/line_spacing = 3
+theme_override_constants/paragraph_spacing = 0
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 0
+theme_override_constants/outline_size = 0
+theme_override_constants/shadow_outline_size = 0
+theme_override_font_sizes/font_size = 12
+text = "Common"
+horizontal_alignment = 1

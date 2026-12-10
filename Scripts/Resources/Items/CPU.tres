@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://dpdv5n4aoy7ph"]
+
+[ext_resource type="Script" uid="uid://b011tlm7loc7j" path="res://Scripts/Resources/InventoryItem.gd" id="1_r6nwp"]
+[ext_resource type="Texture2D" uid="uid://n186rsbkpkgb" path="res://Assets/SlotMachineParts/CPUInv.png" id="2_74i3r"]
+
+[resource]
+script = ExtResource("1_r6nwp")
+name = "CPU"
+texture = ExtResource("2_74i3r")
+metadata/_custom_type_script = "uid://b011tlm7loc7j"
