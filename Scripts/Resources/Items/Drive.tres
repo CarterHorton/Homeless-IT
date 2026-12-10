@@ -1,10 +1,10 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://bjabmwj1ouebn"]
 
-[ext_resource type="Script" path="res://Scripts/Resources/InventoryItem.gd" id="1_ybxjg"]
-[ext_resource type="Texture2D" uid="uid://4d28r2187qk4" path="res://Assets/SlotMachineParts/DriveInv.png" id="2_2hdt4"]
+[ext_resource type="Script" uid="uid://b011tlm7loc7j" path="res://Scripts/Resources/InventoryItem.gd" id="1_ybxjg"]
+[ext_resource type="Texture2D" uid="uid://6tcqeoeb04gd" path="res://Assets/Laptop1/drive-sheet-0004.png" id="2_ybxjg"]
 
 [resource]
 script = ExtResource("1_ybxjg")
 name = "Drive"
-texture = ExtResource("2_2hdt4")
+texture = ExtResource("2_ybxjg")
 metadata/_custom_type_script = "uid://b011tlm7loc7j"

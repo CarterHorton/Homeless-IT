@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://crp25o5tofwsr"]
 
-[ext_resource type="Script" path="res://Scripts/Resources/InventoryItem.gd" id="1_hjtn2"]
-[ext_resource type="Texture2D" uid="uid://pe210wey28rk" path="res://Assets/SlotMachineParts/BatteryInv.png" id="2_hjtn2"]
+[ext_resource type="Script" uid="uid://b011tlm7loc7j" path="res://Scripts/Resources/InventoryItem.gd" id="1_hjtn2"]
+[ext_resource type="Texture2D" uid="uid://74sl5px4fbt8" path="res://Assets/Laptop1/battery-sheet-0003.png" id="2_hjtn2"]
 
 [resource]
 script = ExtResource("1_hjtn2")

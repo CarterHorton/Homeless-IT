@@ -18,3 +18,5 @@ func remove(item: InvItem):
 			i.item = null
 			return true
 	return false
+	
+	

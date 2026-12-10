@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ch30a5x63dbnl"]
+
+[ext_resource type="Texture2D" uid="uid://cry7pj2bkjgqm" path="res://Assets/monogram/pico-8/monogram.p8.png" id="1_i8h6y"]
+
+[node name="Node2D" type="Node2D" unique_id=696922447]
+
+[node name="Monogram_p8" type="Sprite2D" parent="." unique_id=310650829]
+position = Vector2(80, 104)
+texture = ExtResource("1_i8h6y")

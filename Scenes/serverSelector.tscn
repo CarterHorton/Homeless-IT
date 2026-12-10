@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://dbmctxjt0o1ge"]
+
+[ext_resource type="FontFile" uid="uid://c6l1jw114hgj3" path="res://Assets/monogram/ttf/monogram-extended.ttf" id="1_jnsys"]
+[ext_resource type="Script" uid="uid://civ24hm3x56n8" path="res://Scripts/SSController.gd" id="1_woar3"]
+[ext_resource type="PackedScene" uid="uid://bp7vhd70m5axf" path="res://Scenes/ToolTip.tscn" id="2_1gxk3"]
+
+[sub_resource type="Gradient" id="Gradient_novc4"]
+colors = PackedColorArray(0.07683582, 0.07683582, 0.07683582, 1, 0.0885599, 0.0885599, 0.0885599, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_7qaqd"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_4biqu"]
+noise = SubResource("FastNoiseLite_7qaqd")
+color_ramp = SubResource("Gradient_novc4")
+
+[sub_resource type="LabelSettings" id="LabelSettings_knlnu"]
+font = ExtResource("1_jnsys")
+
+[sub_resource type="LabelSettings" id="LabelSettings_rq1h3"]
+font = ExtResource("1_jnsys")
+
+[node name="serverSelector" type="Control" unique_id=361412629]
+texture_filter = 1
+layout_mode = 3
+anchor_right = 0.23700002
+anchor_bottom = 0.231
+offset_right = -0.024017334
+offset_bottom = 0.31199646
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_woar3")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=105480557]
+layout_mode = 0
+offset_right = 273.0
+offset_bottom = 150.0
+texture = SubResource("NoiseTexture2D_4biqu")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1137540189]
+layout_mode = 0
+offset_right = 273.0
+offset_bottom = 150.0
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=130212555]
+layout_mode = 2
+text = "What should the computer run?"
+label_settings = SubResource("LabelSettings_knlnu")
+
+[node name="ServerName" type="Label" parent="VBoxContainer" unique_id=1835691773]
+layout_mode = 2
+text = "WebServer 1"
+label_settings = SubResource("LabelSettings_rq1h3")
+
+[node name="Web" type="Button" parent="VBoxContainer" unique_id=1096473302]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_jnsys")
+theme_override_font_sizes/font_size = 16
+text = "Web Server"
+
+[node name="PanelContainer" parent="VBoxContainer/Web" unique_id=1967964539 instance=ExtResource("2_1gxk3")]
+layout_mode = 0
+
+[node name="AI" type="Button" parent="VBoxContainer" unique_id=1814518999]
+layout_mode = 2
+tooltip_text = "Runs every 5 seconds making 1.25 dollars. breaks computers slowely"
+tooltip_auto_translate_mode = 1
+theme_override_fonts/font = ExtResource("1_jnsys")
+theme_override_font_sizes/font_size = 16
+text = "AI Server"
+
+[node name="PanelContainer" parent="VBoxContainer/AI" unique_id=714538571 instance=ExtResource("2_1gxk3")]
+layout_mode = 0
+
+[node name="Next" type="Button" parent="VBoxContainer" unique_id=674485250]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_jnsys")
+text = "Next"
+
+[node name="Back" type="Button" parent="VBoxContainer" unique_id=648627580]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_jnsys")
+text = "Back"
+
+[connection signal="mouse_entered" from="VBoxContainer/Web" to="VBoxContainer/Web/PanelContainer" method="_on_web_mouse_entered"]
+[connection signal="mouse_exited" from="VBoxContainer/Web" to="VBoxContainer/Web/PanelContainer" method="_on_web_mouse_exited"]
+[connection signal="pressed" from="VBoxContainer/Web" to="." method="_on_web_pressed"]
+[connection signal="mouse_entered" from="VBoxContainer/AI" to="VBoxContainer/AI/PanelContainer" method="_on_ai_mouse_entered"]
+[connection signal="mouse_exited" from="VBoxContainer/AI" to="VBoxContainer/AI/PanelContainer" method="_on_ai_mouse_exited"]
+[connection signal="pressed" from="VBoxContainer/AI" to="." method="_on_ai_pressed"]
+[connection signal="pressed" from="VBoxContainer/Next" to="." method="_on_next_pressed"]
+[connection signal="pressed" from="VBoxContainer/Back" to="." method="_on_back_pressed"]
