@@ -15,6 +15,10 @@ func _process(delta: float) -> void:
 func spinWheel():
 	return await Player.spinWheel()
 
+func openWorkbench():
+	Player.canMove = false
+	
+	
 func collect(item):
 	inv.insert(item)
 	

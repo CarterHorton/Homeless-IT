@@ -1,0 +1,121 @@
+[gd_scene format=3 uid="uid://b2yxjcjfojbvj"]
+
+[ext_resource type="Script" uid="uid://cohljbx2wl2mk" path="res://Scripts/laptop_assembly.gd" id="1_5c874"]
+[ext_resource type="PackedScene" uid="uid://dm2ol6uqr46i" path="res://Scenes/InvUISlot.tscn" id="1_80uk6"]
+[ext_resource type="Texture2D" uid="uid://rxgmmvp1qqx0" path="res://Assets/SlotMachineParts/RAMInv.png" id="2_3f4ww"]
+[ext_resource type="Resource" uid="uid://ba0aohayfrdty" path="res://Scripts/Resources/workbenchInv.tres" id="3_qgb2u"]
+[ext_resource type="Texture2D" uid="uid://n186rsbkpkgb" path="res://Assets/SlotMachineParts/CPUInv.png" id="4_qgb2u"]
+[ext_resource type="Texture2D" uid="uid://4d28r2187qk4" path="res://Assets/SlotMachineParts/DriveInv.png" id="5_eqxay"]
+[ext_resource type="Texture2D" uid="uid://pe210wey28rk" path="res://Assets/SlotMachineParts/BatteryInv.png" id="6_i12sa"]
+[ext_resource type="Texture2D" uid="uid://b7mkfygwwtx23" path="res://Assets/SlotMachineParts/CPUCoolerInv.png" id="7_1h2ls"]
+
+[node name="LaptopAssembly" type="Control" unique_id=1873603397]
+z_index = 4
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5c874")
+
+[node name="Panel" type="Panel" parent="." unique_id=1512397528]
+layout_mode = 0
+offset_right = 569.0
+offset_bottom = 367.0
+
+[node name="sections" type="Control" parent="." unique_id=1951055005]
+anchors_preset = 0
+offset_left = 11.0
+offset_top = 2.0
+offset_right = 51.0
+offset_bottom = 42.0
+
+[node name="RAM" parent="sections" unique_id=189423613 instance=ExtResource("1_80uk6")]
+layout_mode = 0
+offset_left = 66.0
+offset_top = 104.99999
+offset_right = 96.0
+offset_bottom = 135.0
+scale = Vector2(3.3, 3.3)
+inv = ExtResource("3_qgb2u")
+
+[node name="Sprite2D2" type="Sprite2D" parent="sections/RAM" unique_id=1572159936]
+modulate = Color(1, 1, 1, 0.28235295)
+position = Vector2(15, 13)
+texture = ExtResource("2_3f4ww")
+
+[node name="CPU" parent="sections" unique_id=1759556780 instance=ExtResource("1_80uk6")]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 16.0
+offset_right = 247.0
+offset_bottom = 46.0
+scale = Vector2(3.3, 3.3)
+inv = ExtResource("3_qgb2u")
+
+[node name="Sprite2D2" type="Sprite2D" parent="sections/CPU" unique_id=426608367]
+modulate = Color(1, 1, 1, 0.40392157)
+position = Vector2(15, 13)
+texture = ExtResource("4_qgb2u")
+
+[node name="Drive" parent="sections" unique_id=1958285297 instance=ExtResource("1_80uk6")]
+layout_mode = 0
+offset_left = 365.0
+offset_top = 120.0
+offset_right = 395.0
+offset_bottom = 150.0
+scale = Vector2(3.3, 3.3)
+inv = ExtResource("3_qgb2u")
+
+[node name="Sprite2D2" type="Sprite2D" parent="sections/Drive" unique_id=1681100682]
+modulate = Color(1, 1, 1, 0.4)
+position = Vector2(15, 13)
+texture = ExtResource("5_eqxay")
+
+[node name="Battery" parent="sections" unique_id=1136766317 instance=ExtResource("1_80uk6")]
+layout_mode = 0
+offset_left = 315.0
+offset_top = 241.0
+offset_right = 345.0
+offset_bottom = 271.0
+scale = Vector2(3.3, 3.3)
+inv = ExtResource("3_qgb2u")
+
+[node name="Sprite2D2" type="Sprite2D" parent="sections/Battery" unique_id=1989551526]
+self_modulate = Color(1, 1, 1, 0.4)
+position = Vector2(15, 13)
+texture = ExtResource("6_i12sa")
+
+[node name="CPUCooler" parent="sections" unique_id=57655075 instance=ExtResource("1_80uk6")]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 241.0
+offset_right = 161.0
+offset_bottom = 271.0
+scale = Vector2(3.3, 3.3)
+inv = ExtResource("3_qgb2u")
+
+[node name="Sprite2D2" type="Sprite2D" parent="sections/CPUCooler" unique_id=1164323250]
+modulate = Color(1, 1, 1, 0.4)
+position = Vector2(15, 13)
+texture = ExtResource("7_1h2ls")
+
+[node name="Button" type="Button" parent="." unique_id=56718876]
+layout_mode = 0
+offset_left = 238.0
+offset_top = 205.0
+offset_right = 325.0
+offset_bottom = 236.0
+text = "Assemble!"
+
+[node name="Button2" type="Button" parent="." unique_id=2100738661]
+layout_mode = 0
+offset_left = 518.0
+offset_top = 327.0
+offset_right = 555.0
+offset_bottom = 358.0
+text = "Exit
+"
+
+[connection signal="pressed" from="Button2" to="." method="_on_exit_pressed"]

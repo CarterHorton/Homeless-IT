@@ -4,6 +4,7 @@ extends CharacterBody2D
 @onready var sprite = $AnimatedSprite2D
 @onready var animator = $AnimationPlayer
 @onready var slots = $Slots
+@onready var laptopAssembly = $LaptopAssembly
 var InitialSpeed = SPEED
 var canMove = true
 
