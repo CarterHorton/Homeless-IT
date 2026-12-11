@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://71xna653qffc" path="res://Assets/monogram/ttf/monogram.ttf" id="3_uy3b0"]
 [ext_resource type="Texture2D" uid="uid://b3msagbgc3qy7" path="res://Assets/inventory/UI_TravelBook_Slot01b.png" id="4_iynit"]
 [ext_resource type="Texture2D" uid="uid://cfyejuovqsqde" path="res://Assets/inventory/UI_TravelBook_BookPageRight01a.png" id="5_f64u0"]
+[ext_resource type="Texture2D" uid="uid://ckdu71b6se5aj" path="res://Assets/Tilemap(Rouglike)/tilemap.png" id="6_f64u0"]
 
 [node name="Node2D" type="Node2D" unique_id=696922447]
 script = ExtResource("1_7xmno")
@@ -15,7 +16,7 @@ scale = Vector2(1.75625, 1.807317)
 texture = ExtResource("1_i8h6y")
 
 [node name="Monogram_p9" type="Sprite2D" parent="." unique_id=747289449]
-position = Vector2(612, 253)
+position = Vector2(589, 252.99998)
 scale = Vector2(1.75625, 1.807317)
 texture = ExtResource("1_i8h6y")
 
@@ -81,6 +82,61 @@ texture = ExtResource("4_iynit")
 position = Vector2(79.38437, 54.384792)
 scale = Vector2(0.4881605, 0.6226349)
 texture = ExtResource("5_f64u0")
+
+[node name="Monogram_p10" type="Sprite2D" parent="." unique_id=160711056]
+position = Vector2(931, 253)
+scale = Vector2(1.75625, 1.807317)
+texture = ExtResource("1_i8h6y")
+
+[node name="ColorRect" type="ColorRect" parent="Monogram_p10" unique_id=1972761822]
+offset_left = -72.88256
+offset_top = -99.59515
+offset_right = 70.03559
+offset_bottom = -82.99596
+color = Color(0.39215687, 0.39215687, 0.39215687, 1)
+
+[node name="Label" type="Label" parent="Monogram_p10/ColorRect" unique_id=456884657]
+texture_filter = 1
+layout_mode = 0
+offset_left = 2.2775822
+offset_top = -1.1066017
+offset_right = 145.76514
+offset_bottom = 19.36573
+theme_override_fonts/font = ExtResource("3_uy3b0")
+theme_override_font_sizes/font_size = 22
+text = "Kenney.nl"
+
+[node name="ColorRect3" type="ColorRect" parent="Monogram_p10" unique_id=1304581715]
+offset_left = -63.202847
+offset_top = 61.97032
+offset_right = 63.77222
+offset_bottom = 91.29556
+color = Color(0.20392157, 0.20392157, 0.20392157, 1)
+
+[node name="Label" type="Label" parent="Monogram_p10/ColorRect3" unique_id=1958008324]
+texture_filter = 1
+layout_mode = 0
+offset_left = 14.234877
+offset_top = 2.2132206
+offset_right = 110.23488
+offset_bottom = 25.21322
+theme_override_fonts/font = ExtResource("3_uy3b0")
+theme_override_font_sizes/font_size = 12
+text = "Roguelike Indoors & 
+Roguelike Modern City"
+horizontal_alignment = 1
+
+[node name="ColorRect2" type="ColorRect" parent="Monogram_p10" unique_id=44080473]
+offset_left = -55.800713
+offset_top = -73.03644
+offset_right = 55.800697
+offset_bottom = 43.711212
+color = Color(0.003921569, 0.003921569, 0.003921569, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="Monogram_p10/ColorRect2" unique_id=858741106]
+position = Vector2(55.7349, 58.894215)
+scale = Vector2(0.19967923, 0.26223114)
+texture = ExtResource("6_f64u0")
 
 [node name="Exit" type="Button" parent="." unique_id=1154462909]
 offset_left = 993.0
