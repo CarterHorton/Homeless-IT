@@ -9,8 +9,6 @@ var startup = true
 
 func _ready():
 	inv.update.connect(update_slots)
-	for slot in slots:
-		slot.inv = inv
 	update_slots()
 	close()
 	

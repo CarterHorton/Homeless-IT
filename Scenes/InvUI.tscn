@@ -7,7 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://d4ags2r3xtk2x" path="res://Assets/TrashCan.png" id="5_rokab"]
 [ext_resource type="Script" uid="uid://u56l6xpygbbq" path="res://Scripts/trash_can.gd" id="6_rokab"]
 [ext_resource type="Resource" uid="uid://dodtp2gxixwt0" path="res://Scripts/Resources/playerInv.tres" id="7_4c31p"]
-[ext_resource type="Resource" uid="uid://ba0aohayfrdty" path="res://Scripts/Resources/workbenchInv.tres" id="8_dqw40"]
 
 [node name="InvUI" type="Control" unique_id=1737897862]
 z_index = 5
@@ -98,4 +97,3 @@ texture_hover = ExtResource("5_rokab")
 stretch_mode = 0
 script = ExtResource("6_rokab")
 inv = ExtResource("7_4c31p")
-workbench = ExtResource("8_dqw40")
