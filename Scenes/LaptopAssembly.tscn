@@ -11,7 +11,6 @@
 [ext_resource type="FontFile" uid="uid://c6l1jw114hgj3" path="res://Assets/monogram/ttf/monogram-extended.ttf" id="9_eqxay"]
 
 [node name="LaptopAssembly" type="Control" unique_id=1873603397]
-z_index = 4
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -40,6 +39,7 @@ offset_right = 96.0
 offset_bottom = 135.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "RAM"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/RAM" unique_id=1572159936]
 modulate = Color(1, 1, 1, 0.28235295)
@@ -54,6 +54,7 @@ offset_right = 247.0
 offset_bottom = 46.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "CPU"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/CPU" unique_id=426608367]
 modulate = Color(1, 1, 1, 0.40392157)
@@ -68,6 +69,7 @@ offset_right = 395.0
 offset_bottom = 150.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "Drive"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/Drive" unique_id=1681100682]
 modulate = Color(1, 1, 1, 0.4)
@@ -82,6 +84,7 @@ offset_right = 345.0
 offset_bottom = 271.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "Battery"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/Battery" unique_id=1989551526]
 self_modulate = Color(1, 1, 1, 0.4)
@@ -96,6 +99,7 @@ offset_right = 161.0
 offset_bottom = 271.0
 scale = Vector2(3.3, 3.3)
 inv = ExtResource("3_qgb2u")
+acceptedItemName = "CPUCooler"
 
 [node name="Sprite2D2" type="Sprite2D" parent="sections/CPUCooler" unique_id=1164323250]
 modulate = Color(1, 1, 1, 0.4)
@@ -128,4 +132,5 @@ theme_override_fonts/font = ExtResource("9_eqxay")
 theme_override_font_sizes/font_size = 48
 text = "Press T to access the server menu"
 
+[connection signal="pressed" from="Button" to="." method="_on_assembly_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_exit_pressed"]

@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://bald0hak7thda" path="res://Assets/PlayerSprites/Player16_WalkUpLeft.png" id="8_lxmjj"]
 [ext_resource type="Texture2D" uid="uid://dl02xrc44v1r5" path="res://Assets/PlayerSprites/Player16_WalkUpRight.png" id="9_uk32v"]
 [ext_resource type="PackedScene" uid="uid://dbmctxjt0o1ge" path="res://Scenes/serverSelector.tscn" id="14_lxmjj"]
+[ext_resource type="PackedScene" uid="uid://nxsuhwvdff70" path="res://Scenes/PauseMenu.tscn" id="14_uk32v"]
 
 [sub_resource type="Animation" id="Animation_c8bqh"]
 resource_name = "Idle"
@@ -543,7 +544,10 @@ shape = SubResource("CapsuleShape2D_1euqg")
 visible = false
 
 [node name="serverSelector" parent="CharacterBody2D" unique_id=361412629 instance=ExtResource("14_lxmjj")]
+z_index = 5
 offset_left = -139.0
 offset_top = -74.0
 offset_right = -139.0
 offset_bottom = -74.0
+
+[node name="PauseMenu" parent="." unique_id=1549101363 instance=ExtResource("14_uk32v")]

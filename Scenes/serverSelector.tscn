@@ -20,6 +20,7 @@ font = ExtResource("1_jnsys")
 font = ExtResource("1_jnsys")
 
 [node name="serverSelector" type="Control" unique_id=361412629]
+process_mode = 1
 texture_filter = 1
 layout_mode = 3
 anchor_right = 0.23700002

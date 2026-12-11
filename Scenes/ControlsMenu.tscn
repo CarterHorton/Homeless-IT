@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://ll1bkqncabm3"]
+
+[ext_resource type="Script" uid="uid://d3j7p4jilcimd" path="res://Scripts/controls_menu.gd" id="1_bx3et"]
+
+[node name="ControlsMenu" type="Control" unique_id=204200486]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bx3et")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1891479264]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=6584442]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=535851637]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1790861233]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Controls"
+horizontal_alignment = 1
+
+[node name="ControlsLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1087962126]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "W, A, S, D or Arrow Keys: Move / Navigate menus
+ESCAPE: Pause the game
+H or I: Open inventory
+SHIFT: Sprint
+SPACE (at the dumpster): Get computer parts"
+
+[node name="BackButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1079864557]
+layout_mode = 2
+text = "Back"

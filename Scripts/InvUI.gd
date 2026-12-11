@@ -9,6 +9,8 @@ var startup = true
 
 func _ready():
 	inv.update.connect(update_slots)
+	for slot in slots:
+		slot.inv = inv
 	update_slots()
 	close()
 	
@@ -19,6 +21,7 @@ func update_slots():
 		laptop_assembly.update_slots()
 	else:
 		startup=false
+
 func _process(delta):
 	if Input.is_action_just_pressed("Inventory"):
 		if is_open:
