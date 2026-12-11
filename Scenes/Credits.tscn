@@ -3,14 +3,84 @@
 [ext_resource type="Script" uid="uid://di3d4sv8ve36m" path="res://Scripts/credits.gd" id="1_7xmno"]
 [ext_resource type="Texture2D" uid="uid://cry7pj2bkjgqm" path="res://Assets/monogram/pico-8/monogram.p8.png" id="1_i8h6y"]
 [ext_resource type="FontFile" uid="uid://71xna653qffc" path="res://Assets/monogram/ttf/monogram.ttf" id="3_uy3b0"]
+[ext_resource type="Texture2D" uid="uid://b3msagbgc3qy7" path="res://Assets/inventory/UI_TravelBook_Slot01b.png" id="4_iynit"]
+[ext_resource type="Texture2D" uid="uid://cfyejuovqsqde" path="res://Assets/inventory/UI_TravelBook_BookPageRight01a.png" id="5_f64u0"]
 
 [node name="Node2D" type="Node2D" unique_id=696922447]
 script = ExtResource("1_7xmno")
 
 [node name="Monogram_p8" type="Sprite2D" parent="." unique_id=310650829]
-position = Vector2(140.5, 186.75)
+position = Vector2(242, 251)
 scale = Vector2(1.75625, 1.807317)
 texture = ExtResource("1_i8h6y")
+
+[node name="Monogram_p9" type="Sprite2D" parent="." unique_id=747289449]
+position = Vector2(612, 253)
+scale = Vector2(1.75625, 1.807317)
+texture = ExtResource("1_i8h6y")
+
+[node name="ColorRect" type="ColorRect" parent="Monogram_p9" unique_id=447156089]
+offset_left = -72.88256
+offset_top = -99.59515
+offset_right = 70.03559
+offset_bottom = -82.99596
+color = Color(0.39215687, 0.39215687, 0.39215687, 1)
+
+[node name="Label" type="Label" parent="Monogram_p9/ColorRect" unique_id=2084908453]
+texture_filter = 1
+layout_mode = 0
+offset_left = 2.2775822
+offset_top = -1.1066017
+offset_right = 106.27758
+offset_bottom = 8.893398
+theme_override_fonts/font = ExtResource("3_uy3b0")
+theme_override_font_sizes/font_size = 12
+text = "Crusenho Agus Hennihuno"
+
+[node name="Label2" type="Label" parent="Monogram_p9/ColorRect" unique_id=1569556538]
+texture_filter = 1
+layout_mode = 0
+offset_left = 42.135235
+offset_top = 8.852909
+offset_right = 150.13524
+offset_bottom = 18.85291
+theme_override_fonts/font = ExtResource("3_uy3b0")
+theme_override_font_sizes/font_size = 12
+text = "https://crusenho.itch.io"
+
+[node name="ColorRect3" type="ColorRect" parent="Monogram_p9" unique_id=336698151]
+offset_left = -63.202847
+offset_top = 61.97032
+offset_right = 63.77222
+offset_bottom = 91.29556
+color = Color(0.20392157, 0.20392157, 0.20392157, 1)
+
+[node name="Label" type="Label" parent="Monogram_p9/ColorRect3" unique_id=722204775]
+texture_filter = 1
+layout_mode = 0
+offset_left = 18.790037
+offset_top = 11.066123
+offset_right = 110.79004
+offset_bottom = 21.066124
+theme_override_fonts/font = ExtResource("3_uy3b0")
+theme_override_font_sizes/font_size = 12
+text = "UI BOOK STYLES PACK "
+
+[node name="ColorRect2" type="ColorRect" parent="Monogram_p9" unique_id=1822144372]
+offset_left = -55.800713
+offset_top = -73.03644
+offset_right = 55.800697
+offset_bottom = 43.711212
+color = Color(0.003921569, 0.003921569, 0.003921569, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="Monogram_p9/ColorRect2" unique_id=495436559]
+position = Vector2(25.05338, 58.650482)
+texture = ExtResource("4_iynit")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Monogram_p9/ColorRect2" unique_id=1391367913]
+position = Vector2(79.38437, 54.384792)
+scale = Vector2(0.4881605, 0.6226349)
+texture = ExtResource("5_f64u0")
 
 [node name="Exit" type="Button" parent="." unique_id=1154462909]
 offset_left = 993.0
