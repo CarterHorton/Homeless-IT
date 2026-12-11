@@ -7010,7 +7010,7 @@ scale = Vector2(0.6508382, 0.65686387)
 position = Vector2(408, -494)
 
 [node name="Part" parent="." unique_id=2109967096 instance=ExtResource("6_rxlga")]
-position = Vector2(-581, -329)
+position = Vector2(-1301, -740)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1546810416]
 

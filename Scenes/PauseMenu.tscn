@@ -4,6 +4,7 @@
 
 [node name="PauseMenu" type="CanvasLayer" unique_id=1549101363]
 process_mode = 3
+layer = 50
 script = ExtResource("1_lj4oq")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=415238863]
