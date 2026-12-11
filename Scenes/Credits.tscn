@@ -1,9 +1,24 @@
 [gd_scene format=3 uid="uid://ch30a5x63dbnl"]
 
+[ext_resource type="Script" uid="uid://di3d4sv8ve36m" path="res://Scripts/credits.gd" id="1_7xmno"]
 [ext_resource type="Texture2D" uid="uid://cry7pj2bkjgqm" path="res://Assets/monogram/pico-8/monogram.p8.png" id="1_i8h6y"]
+[ext_resource type="FontFile" uid="uid://71xna653qffc" path="res://Assets/monogram/ttf/monogram.ttf" id="3_uy3b0"]
 
 [node name="Node2D" type="Node2D" unique_id=696922447]
+script = ExtResource("1_7xmno")
 
 [node name="Monogram_p8" type="Sprite2D" parent="." unique_id=310650829]
-position = Vector2(80, 104)
+position = Vector2(140.5, 186.75)
+scale = Vector2(1.75625, 1.807317)
 texture = ExtResource("1_i8h6y")
+
+[node name="Exit" type="Button" parent="." unique_id=1154462909]
+offset_left = 993.0
+offset_top = 587.0
+offset_right = 1097.0
+offset_bottom = 622.0
+theme_override_fonts/font = ExtResource("3_uy3b0")
+theme_override_font_sizes/font_size = 33
+text = "Exit"
+
+[connection signal="pressed" from="Exit" to="." method="_on_exit_pressed"]

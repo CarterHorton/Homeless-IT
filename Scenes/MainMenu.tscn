@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bhmrd4epx1607" path="res://Scripts/main_menu.gd" id="1_tt5f1"]
 [ext_resource type="Texture2D" uid="uid://w5dxckkq4uai" path="res://Assets/city_bg.png.png" id="2_853f1"]
+[ext_resource type="FontFile" uid="uid://71xna653qffc" path="res://Assets/monogram/ttf/monogram.ttf" id="3_8saeu"]
 
 [node name="MainMenu" type="Control" unique_id=748881963]
 layout_mode = 3
@@ -45,18 +46,33 @@ layout_mode = 2
 
 [node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1200487072]
 layout_mode = 2
-theme_override_font_sizes/font_size = 48
+theme_override_fonts/font = ExtResource("3_8saeu")
+theme_override_font_sizes/font_size = 68
 text = "Homeless IT"
 horizontal_alignment = 1
 
 [node name="StartButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=236463027]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_8saeu")
+theme_override_font_sizes/font_size = 30
 text = "Start"
 
 [node name="ControlsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1497088646]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_8saeu")
+theme_override_font_sizes/font_size = 30
 text = "Controls"
+
+[node name="CreditsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=375660886]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_8saeu")
+theme_override_font_sizes/font_size = 30
+text = "Credits"
 
 [node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1296501547]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_8saeu")
+theme_override_font_sizes/font_size = 30
 text = "Quit"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
