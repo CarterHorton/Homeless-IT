@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Inv" format=3 uid="uid://dodtp2gxixwt0"]
 
-[ext_resource type="Script" path="res://Scripts/inv_slot.gd" id="2_1eygf"]
-[ext_resource type="Script" path="res://Scripts/Inventory.gd" id="3_3ftrm"]
+[ext_resource type="Script" uid="uid://dobmsro6yiw6n" path="res://Scripts/inv_slot.gd" id="2_1eygf"]
+[ext_resource type="Script" uid="uid://ct4hjbdkxggtr" path="res://Scripts/Inventory.gd" id="3_3ftrm"]
 
 [sub_resource type="Resource" id="Resource_7xpq4"]
 script = ExtResource("2_1eygf")
