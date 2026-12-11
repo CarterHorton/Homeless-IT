@@ -6990,7 +6990,6 @@ tile_set = SubResource("TileSet_1euqg")
 
 [node name="Player" parent="MainTiles" unique_id=1737794176 instance=ExtResource("3_3tsjc")]
 unique_name_in_owner = true
-visible = false
 z_index = 20
 position = Vector2(41, -1)
 
@@ -7045,7 +7044,7 @@ scale = Vector2(3.16, 3.16)
 offset_left = 534.0
 offset_top = 133.0
 offset_right = 534.0
-offset_bottom = 133.0
+offset_bottom = -137.0
 
 [connection signal="body_entered" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_entered"]
 [connection signal="body_exited" from="MainTiles/Cafe" to="MainTiles" method="_on_interiors_exited"]

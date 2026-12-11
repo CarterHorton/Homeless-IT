@@ -4,6 +4,7 @@ extends Panel
 @onready var itemVisual: Sprite2D = $CenterContainer/Panel/itemDisplay
 @onready var rarity: Label = $CenterContainer/Panel/Label
 @export var inv: Inv
+@export var acceptedItemName: String = ""
 var inventorySlot: InvSlot
 
 func update(slot: InvSlot):
@@ -37,7 +38,16 @@ func _get_drag_data(at_position):
 	return {"sourceInv": inv,"sourceSlot": inventorySlot}
 	
 func _can_drop_data(at_position: Vector2, data: Variant) -> bool:
-	return data is Dictionary and data.has("sourceInv") and data.has("sourceSlot")
+	if not data is Dictionary or not data.has("sourceSlot"):
+		return false
+	var item = data["sourceSlot"].item
+	
+	if item==null:
+		return false
+	elif acceptedItemName == "":
+		return true
+	else:
+		return item.name==acceptedItemName
 	
 func _drop_data(at_position: Vector2, data: Variant) -> void:
 	var sourceInv: Inv = data["sourceInv"]
